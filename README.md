@@ -1,3 +1,11 @@
+# amart302 · профиль
+
+Сохранил оформление профиля amart302 с анимацией активности на GitHub.
+
+Исходный репозиторий — [amart302/amart302](https://github.com/amart302/amart302).
+
+`#профиль` `#github` `#svg`
+
 <h1>Hi there, I'm Ahmed! 👋</h1>
 <p>
   I'm a Fullstack Developer with a passion for building modern, scalable, and user-friendly applications. I love working with both frontend and backend technologies, and I'm always eager to learn and explore new tools and frameworks.
